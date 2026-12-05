@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://gospelemmy1-dot.github.io/BAUNER-FOOD-SERVICES/sitemap.xml
